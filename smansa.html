@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Website Keren dengan Menu</title>
+<!-- Google Fonts untuk tampilan lebih menarik -->
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
+<style>
+  /* Reset dan gaya dasar */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+  }
+
+  /* Navigasi */
+  nav {
+    background-color: #1e90ff; /* Warna biru cerah */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+
+  .nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+  }
+
+  /* Logo atau Judul */
+  .logo {
+    font-size: 1.8em;
+    font-weight: 700;
+    color: white;
+  }
+
+  /* Menu Utama */
+  ul.menu {
+    list-style: none;
+    display: flex;
+  }
+
+  ul.menu li {
+    margin-left: 20px;
+  }
+
+  ul.menu li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    padding: 10px 15px;
+    border-radius: 4px;
+    transition: background-color 0.3s, transform 0.2s;
+  }
+
+  ul.menu li a:hover {
+    background-color: #63b3ed;
+    transform: translateY(-2px);
+  }
+
+  /* Responsif - menu hamburger untuk layar kecil */
+  @media(max-width: 768px) {
+    .menu {
+      position: absolute;
+      top: 60px;
+      right: 20px;
+      background-color: #1e90ff;
+      flex-direction: column;
+      width: 150px;
+      display: none;
+    }
+
+    .menu.show {
+      display: flex;
+    }
+
+    .menu-toggle {
+      display: block;
+      cursor: pointer;
+      font-size: 24px;
+      color: white;
+    }
+  }
+
+  /* Konten utama */
+  .content {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  }
+
+  .content h1 {
+    margin-bottom: 20px;
+    color: #333;
+  }
+
+  /* Tombol menu untuk layar kecil */
+  .menu-toggle {
+    display: none;
+  }
+</style>
+</head>
+<body>
+
+<!-- Navigasi -->
+<nav>
+  <div class="nav-container">
+    <div class="logo">DEEP LEARNING</div>
+    <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+    <ul class="menu" id="menu">
+      <li><a href="https://info.gtk.dikdasmen.go.id">INFO GTK</a></li>
+      <li><a href="https://guru.kemdikbud.go.id">RUANG GTK</a></li>
+      <li><a href="https://gtk.belajar.kemendikdasmen.go.id">SIMPKB</a></li>
+      <li><a href="https://m.facebook.com.search.pasifikus">KONTAK</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Konten utama -->
+<div class="content">
+  <h1>SMAN1 LEMBOR SELATAN</h1>
+  <p>SELAMAT DATANG.SALAM HANGAT BUAT KITA SEMUA TUHAN MEMBERKATI.</p>
+</div>
+
+<!-- Script untuk menu responsif -->
+<script>
+  const menuToggle = document.getElementById('menu-toggle');
+  const menu = document.getElementById('menu');
+
+  menuToggle.addEventListener('click', () => {
+    menu.classList.toggle('show');
+  });
+</script>
+
+</body>
+</html>
